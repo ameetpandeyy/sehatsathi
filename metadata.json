@@ -1,0 +1,6 @@
+{
+  "name": "Sehat Saathi",
+  "description": "Bilingual Hindi and Marathi voice-first health navigation companion for adult fever guidance, fail-safe escalation, public health facility lookup, and caregiver teach-back with tap and text fallback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

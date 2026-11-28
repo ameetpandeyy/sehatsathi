@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Sehat Saathi</string>
+    <string name="cd_app_logo">Sehat Saathi health companion emblem</string>
+    <string name="cd_hero_illustration">Caregiver supporting an adult family member while using voice health guidance toward a primary health centre</string>
+    <string name="cd_mic_start">Start speaking</string>
+    <string name="cd_mic_stop">Stop listening</string>
+    <string name="cd_repeat_audio">Repeat spoken guidance</string>
+    <string name="cd_slow_toggle">Toggle slower speech playback</string>
+    <string name="cd_reset_session">Start a fresh session and clear temporary transcript</string>
+    <string name="cd_back_step">Go to previous step</string>
+    <string name="cd_detect_location">Detect current city and nearest public hospital</string>
+    <string name="cd_nearest_hospital">Nearest public health facility suggestion</string>
+    <string name="cd_mic_wave_active">Live microphone audio wave showing active listening</string>
+    <string name="cd_splash_art">Serene Indian wellness splash illustration</string>
+    <string name="cd_preview_voice">Preview realistic Indian voice</string>
+    <string name="cd_map_3d_toggle">Toggle 3D perspective map view</string>
+    <string name="cd_map_recenter">Detect location and recenter 3D map</string>
+    <string name="cd_open_directions">Open directions in Maps</string>
+    <string name="cd_companion_orb">Tap Sehat Saathi voice orb to speak or interrupt</string>
+    <string name="cd_hands_free_toggle">Toggle hands-free auto listening after voice replies</string>
+    <string name="cd_call_emergency">Call 108 emergency ambulance</string>
+</resources>
